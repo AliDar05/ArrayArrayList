@@ -3,12 +3,7 @@ package bagian2.arraylist;
 import java.util.ArrayList;
 
 public class Latihan5 {
-    public static void main(String[] args) {
-        
-        // ==========================================
-        // KODE BAWAAN (TOTAL & RATA-RATA) - DI ATAS
-        // ==========================================
-        System.out.println("--- Kode Bawaan (Total & Rata-rata) ---");
+    public static void main(String[] args) {;
         ArrayList<Integer> nilai = new ArrayList<>();
         nilai.add(80);
         nilai.add(75);
